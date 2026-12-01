@@ -29,7 +29,7 @@
         <div class="card-container">
     <!-- Card 1 -->
     <div class="card">
-      <a href="https://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game1"/>
           <!-- เพิ่มข้อความ "มาแรง" ที่มุมขวาบน -->
@@ -41,7 +41,7 @@
   </div>
     
     <div class="card">
-      <a href="https://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game2"/>
           <div class="badge">HOT</div>
@@ -52,7 +52,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game3" />
           <div class="badge">HOT</div>
@@ -63,7 +63,7 @@
     </div>
 
     <div class="card">
-      <a href="hhttps://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game4"/>
           <div class="badge">HOT</div>
@@ -74,7 +74,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game5"/>
           <div class="badge">HOT</div>
@@ -85,7 +85,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/Zz4sLn6">
+      <a href="https://lin.ee/yBusqun">
         <div class="card-description">
           <img class="img-game6" />
           <div class="badge">HOT</div>
